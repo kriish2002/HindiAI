@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+
+# Audio and temporary test outputs
+*.wav
+*.tmp
+test_hindi.txt
+test_out.wav
+voices/*.wav
