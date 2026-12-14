@@ -22,11 +22,11 @@ if sys.platform == "win32":
 # HINDI DESI AI ASSISTANT CONFIGURATION
 # ==========================================
 
-MODEL = "qwen2.5:1.5b"
+MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:1.5b")
 
-PIPER = r"C:\HindiAI\.venv\Scripts\piper.exe"
-VOICE = r"C:\HindiAI\voices\hi_IN-priyamvada-medium.onnx"
-CONFIG = r"C:\HindiAI\voices\hi_IN-priyamvada-medium.onnx.json"
+PIPER = os.getenv("HINDIAI_PIPER", r"C:\HindiAI\.venv\Scripts\piper.exe")
+VOICE = os.getenv("HINDIAI_VOICE", r"C:\HindiAI\voices\hi_IN-priyamvada-medium.onnx")
+CONFIG = os.getenv("HINDIAI_CONFIG", r"C:\HindiAI\voices\hi_IN-priyamvada-medium.onnx.json")
 
 # Audio Recording Settings (Optimized for 16kHz mono Whisper)
 AUDIO_SAMPLE_RATE = 16000
